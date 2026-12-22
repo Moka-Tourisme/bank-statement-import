@@ -6,7 +6,7 @@
     "name": "Bank Statement Tresor Public Import",
     "summary": "Import tresor public files as Bank Statements in Odoo",
     "author": "MokaTourisme",
-    "version": "16.0.1.0.1",
+    "version": "16.0.1.0.2",
     "category": "Accounting",
     "website": "https://github.com/OCA/bank-statement-import",
     "license": "AGPL-3",

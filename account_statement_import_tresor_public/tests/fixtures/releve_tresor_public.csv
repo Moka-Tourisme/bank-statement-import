@@ -1,0 +1,15 @@
+Relevé des opérations des 60 derniers jours;;;
+;;;
+;;;
+Numéro de compte :;Intitulé du compte :;;
+1000001;COMPTE EXEMPLE REGIE RECETTES                            ;;
+Date de consultation :;Solde du compte au 10/11/2026 :;;
+10/11/2026;11 000,00;;
+;;;
+Date;Libellé;Débit;Crédit
+04/11/2026;REMISE CB NO 000001 03/11/26 - SITE EXEMPLE 0000001 -;;272,8
+04/11/2026;COMM REMISE CB 000001 03/11/26 - SITE EXEMPLE 0000001 -;1,51;
+05/11/2026;REMISE CB NO 000002 04/11/26 - SITE EXEMPLE 0000001 -;;1 206,36
+05/11/2026;COMM REMISE CB 000002 04/11/26 - SITE EXEMPLE 0000001 -;1,26;
+06/11/2026;VIRT SEPA Organisme exemple REF 1234;;10 269,03
+09/11/2026;PRLV SEPA Fournisseur exemple REF 5678;45,9;
